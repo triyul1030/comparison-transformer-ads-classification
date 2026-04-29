@@ -1,0 +1,5 @@
+models/*.pt
+data/*.csv
+experiments/*.pkl
+!experiments/best_hyperparams.json
+**/experiment_checkpoint.pkl

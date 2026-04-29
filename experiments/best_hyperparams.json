@@ -1,0 +1,27 @@
+{
+  "bert-multilingual": {
+    "batch_size": 8,
+    "learning_rate": 2.1901415522788923e-05,
+    "dropout_rate": 0.1281151659199663
+  },
+  "indobert": {
+    "batch_size": 16,
+    "learning_rate": 3.461221227736894e-05,
+    "dropout_rate": 0.16072923060375033
+  },
+  "albert": {
+    "batch_size": 8,
+    "learning_rate": 3.954323687806601e-05,
+    "dropout_rate": 0.15411489829953046
+  },
+  "distilbert": {
+    "batch_size": 16,
+    "learning_rate": 1.819996974151608e-05,
+    "dropout_rate": 0.29093591341203573
+  },
+  "roberta": {
+    "batch_size": 16,
+    "learning_rate": 3.4409417793127055e-05,
+    "dropout_rate": 0.13719799836085722
+  }
+}
